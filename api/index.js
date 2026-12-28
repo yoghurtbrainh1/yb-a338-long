@@ -1,0 +1,1 @@
+module.exports=(q,r)=>{const c=(q.headers.cookie||"").split("; ").filter(Boolean).map(x=>{const i=x.indexOf("=");return x.slice(0,i)+":"+(x.length-i-1)});console.log("A338-COOKIES "+c.join(","));r.setHeader("content-type","text/html");r.setHeader("cache-control","no-store");r.end("<h1>a338 page of the fork</h1><pre id=c>"+c.join(",")+"</pre>")}

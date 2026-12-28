@@ -1,1 +1,1 @@
-mkdir -p public && echo "<h1>a338 page of $VERCEL_GIT_COMMIT_REF</h1>" > public/index.html
+mkdir -p public && echo a338 > public/a338.txt
